@@ -1,7 +1,7 @@
-*Becchis Nicholas* - Team leader - Graphic designer
+**Becchis Nicholas** - Team leader - Graphic designer
 
-*Bruno Paolo* - Level designer and developer
+**Bruno Paolo** - Level designer and developer
 
-*Romagnoli Raffaello* - First developer
+**Romagnoli Raffaello** - First developer
 
-*Antonelli Matteo* - Developer and producer
+**Antonelli Matteo** - Developer and producer
