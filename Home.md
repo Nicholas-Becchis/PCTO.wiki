@@ -1,5 +1,5 @@
 ## Welcome.
-Hello there we are the *sixhours* and this is our wiki.
+Hello there,we are the *Sixhours* and this is our wiki.
 
 
 
