@@ -1,5 +1,5 @@
 ## Welcome.
-Hello there,we are the *Sixhours* and this is our wiki.
+Hello there, we are *Sixhours* and this is our wiki.
 
 
 
@@ -11,4 +11,4 @@ chose one link here to start.
 
 -[Github repository](https://github.com/Nicholas-Becchis/PCTO)
 
--[Diario di bordo](https://docs.google.com/spreadsheets/d/1X6GCIlhJAvcb8jPN5w7fDKRehVsjF0IeqyBeIfd3f_Q/edit#gid=0)
+-[Activities Diary](https://docs.google.com/spreadsheets/d/1X6GCIlhJAvcb8jPN5w7fDKRehVsjF0IeqyBeIfd3f_Q/edit#gid=0)
