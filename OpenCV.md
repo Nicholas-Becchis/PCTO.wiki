@@ -5,4 +5,4 @@ The library we used to be able to recognise the player's movements and display t
 
 ## how it works
 
-OpenCv detects some parts of the body (es. the face) and returns the X & Y coordinates by which we can make the character move.
+OpenCv detects some parts of the body (es. the face), returns the X & Y coordinates and let us make the character move with our body.
