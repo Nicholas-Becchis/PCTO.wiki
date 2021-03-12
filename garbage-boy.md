@@ -20,5 +20,5 @@ to create the characters the program we used was *adobe photoshop*.
 3. [Associazione Italiana Sclerosi Multipla](https://www.aism.it/)  
 4. [Istituto Italiano di Tecnologia](https://www.iit.it/)
 
-We have to thanks : Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.  
+We have to thanks the experts : Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.  
 Finally we also thanks the professor Lerda and professor Conradi who helped us and were always avaible for clarification
