@@ -1,7 +1,7 @@
 
 ## Tutorial
 In this game the main character (Bob) has to collect the garbage and avoid the enemies to win;  
-To move the character you have to move your self to the right or left trying to go towards the rubbish to pick it up and increase your score.
+To move the character you have to move your torso to the right or left trying to go towards the rubbish to pick it up and increase your score.
 The first version is a little bit different, the purpose is to collect rubbish to encraise the score, when the score goes to 500 you can beat the boss,
 and when the score goes to 600 you win.
 
