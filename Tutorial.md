@@ -14,9 +14,7 @@ To move the character you have to move your self to the right or left trying to 
 ![](https://raw.githubusercontent.com/Nicholas-Becchis/PCTO/main/images/cactus.png)
 ![](https://raw.githubusercontent.com/Nicholas-Becchis/PCTO/main/images/agenteP.png)
 
-*Enemies*:
 
-![](https://raw.githubusercontent.com/Nicholas-Becchis/PCTO/main/images/smog.png)
 
 *Rubbish*:
 
