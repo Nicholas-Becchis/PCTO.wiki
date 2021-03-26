@@ -14,11 +14,11 @@ to create the characters the program we used was *adobe photoshop*.
 
 ![](https://www.ambrix.net/wp-content/uploads/2020/06/python-logo-ambrix.png)
 
-## Thanksgiving
+## Thanks
 1. [Wondertech](http://www.wondertechweb.com/)  
 2. [Università di Genova](https://corsi.unige.it/9273)  
 3. [Associazione Italiana Sclerosi Multipla](https://www.aism.it/)  
 4. [Istituto Italiano di Tecnologia](https://www.iit.it/)
 
-We have to thanks the experts : Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.  
-Finally we also thanks the professor Lerda and professor Conradi who helped us and were always avaible for clarification
+We'd like to thank the experts : Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.  
+Finally we'd also like to thank professor Lerda and professor Conradi who helped us and who have always been available for clarification
